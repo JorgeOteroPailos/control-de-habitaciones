@@ -32,8 +32,8 @@ const char* MQTT_CLIENT_ID = "roomsenseg3-hab1-nodo2";  // tiene que ser único 
 const char* HABITACION = "hab1";
 
 // Pines: PLACEHOLDERS, cambiar cuando estén los componentes
-const int PIN_PIR = 4;
-const int PIN_LUZ = 5;
+const int PIN_PIR = 17;
+const int PIN_LUZ = 16;
 
 // Cada cuánto se publican los sensores.
 // Por ahora solo se publica cada 5 s. Más adelante se puede publicar también
