@@ -24,6 +24,14 @@
         "label": "P4 Ambientes 4-5 y SCADA"
     },
     {
+        "id": "312f6bdec3a1a50e",
+        "type": "tab",
+        "label": "Lógica hab1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "brk_mosq",
         "type": "mqtt-broker",
         "name": "Mosquitto público",
@@ -373,6 +381,8 @@
         "tostatus": false,
         "complete": "true",
         "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
         "x": 380,
         "y": 220,
         "wires": []
@@ -2079,5 +2089,109 @@
                 "9060bf59bbd1e03f"
             ]
         ]
+    },
+    {
+        "id": "197a6ca0e5192396",
+        "type": "mqtt in",
+        "z": "312f6bdec3a1a50e",
+        "name": "Presencia hab1",
+        "topic": "roomsenseg3/hab1/sensores",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "brk_mosq",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 340,
+        "wires": [
+            [
+                "6c80f0447fc5e034"
+            ]
+        ]
+    },
+    {
+        "id": "7cd0dbee96ee9eb0",
+        "type": "mqtt in",
+        "z": "312f6bdec3a1a50e",
+        "name": "Órdenes hab1",
+        "topic": "roomsenseg3/hab1/actuadores",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "brk_mosq",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 420,
+        "wires": [
+            [
+                "6c80f0447fc5e034"
+            ]
+        ]
+    },
+    {
+        "id": "35977f5d906fc9b2",
+        "type": "inject",
+        "z": "312f6bdec3a1a50e",
+        "name": "Comprobar cada 30 s",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 200,
+        "y": 240,
+        "wires": [
+            [
+                "6c80f0447fc5e034"
+            ]
+        ]
+    },
+    {
+        "id": "6c80f0447fc5e034",
+        "type": "function",
+        "z": "312f6bdec3a1a50e",
+        "name": "Luz automática hab1",
+        "func": "\n// Control automático de la luz de hab1 según la presencia\n// - Enciende cuando la habitación pasa de vacía a ocupada.\n// - Apaga cuando pasan 10 minutos sin detectar a nadie.\nconst HAB = 'hab1';\nconst TIEMPO_SIN_PRESENCIA = 10 * 60 * 1000;   // 10 minutos en ms (para probar: 30 * 1000)\n\nlet estado = context.get('estado');\nif (!estado) {\n    estado = {\n        presenciaAnterior: false,\n        ultimaPresencia: Date.now(),\n        luzEncendida: false\n    };\n}\nconst ahora = Date.now();\nlet orden = null;\n\n// 1. Mensaje del sensor de presencia\nif (msg.topic === `roomsenseg3/${HAB}/sensores`) {\n    // Por este topic también publican otros nodos de la habitación (ventana...)\n    if (msg.payload.presencia === undefined) {\n        return null;\n    }\n    const presencia = (msg.payload.presencia === true);\n\n    if (presencia) {\n        estado.ultimaPresencia = ahora;\n        if (!estado.presenciaAnterior) {\n            orden = 'ON';   // de nadie a alguien\n        }\n    }\n    estado.presenciaAnterior = presencia;\n}\n\n// 2. Orden de luz (del dashboard o de esta misma función)\nif (msg.topic === `roomsenseg3/${HAB}/actuadores`) {\n    if (msg.payload.actuador === 'luz') {\n        estado.luzEncendida = (msg.payload.valor === 'ON');\n        if (estado.luzEncendida) {\n            // Si alguien la enciende a mano, los 10 minutos cuentan desde ahí\n            estado.ultimaPresencia = ahora;\n        }\n    }\n    context.set('estado', estado);\n    return null;\n}\n\n// 3. Comprobar si hay que apagar (con cada mensaje y con el tick)\nif (orden === null && estado.luzEncendida) {\n    if (ahora - estado.ultimaPresencia >= TIEMPO_SIN_PRESENCIA) {\n        orden = 'OFF';  // 10 minutos sin nadie\n    }\n}\n\n// 4. Guardar estado y enviar la orden si la hay\nif (orden === 'ON') {\n    estado.luzEncendida = true;\n}\nif (orden === 'OFF') {\n    estado.luzEncendida = false;\n}\ncontext.set('estado', estado);\n\nlet texto = 'Luz ';\nif (estado.luzEncendida) {\n    texto += 'ON';\n} else {\n    texto += 'OFF';\n}\nif (estado.presenciaAnterior) {\n    texto += ' · con presencia';\n} else {\n    texto += ' · sin presencia';\n}\nnode.status({ fill: 'blue', shape: 'dot', text: texto });\n\nif (orden === null) {\n    return null;\n}\nreturn {\n    topic: `roomsenseg3/${HAB}/actuadores`,\n    payload: { habitacion: HAB, actuador: 'luz', valor: orden }\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 360,
+        "wires": [
+            [
+                "182fada770daa222"
+            ]
+        ]
+    },
+    {
+        "id": "182fada770daa222",
+        "type": "mqtt out",
+        "z": "312f6bdec3a1a50e",
+        "name": "Enviar orden luz",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "brk_mosq",
+        "x": 800,
+        "y": 360,
+        "wires": []
     }
 ]
