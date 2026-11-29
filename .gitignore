@@ -1,1 +1,4 @@
 datos_nodered/node_modules/
+
+# Credenciales WiFi de los sketches de Arduino
+secrets.h
