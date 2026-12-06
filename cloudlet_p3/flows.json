@@ -1,0 +1,2498 @@
+[
+    {
+        "id": "255856d0d5ad7034",
+        "type": "tab",
+        "label": "P1 - Sensores virtuales",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "tab_clima_george",
+        "type": "tab",
+        "label": "P2 Clima George",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "tab_act_g",
+        "type": "tab",
+        "label": "P3 Actuadores George"
+    },
+    {
+        "id": "tab_amb45_g",
+        "type": "tab",
+        "label": "P4 Ambientes 4-5 y SCADA"
+    },
+    {
+        "id": "312f6bdec3a1a50e",
+        "type": "tab",
+        "label": "Lógica hab1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f26b5968e286f7c8",
+        "type": "tab",
+        "label": "P2 Nodo 1 Pantalla",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ce535ab96766ba9b",
+        "type": "tab",
+        "label": "P3 Cloudlet pruebas",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "brk_mosq",
+        "type": "mqtt-broker",
+        "name": "Mosquitto público",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "closeTopic": "",
+        "willTopic": ""
+    },
+    {
+        "id": "3769eeca07a3b7d9",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "78d47ef0fbd03f55",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "f891abb8ae5c90ba",
+        "type": "ui-page",
+        "name": "RoomSense",
+        "ui": "3769eeca07a3b7d9",
+        "path": "/roomsense",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "78d47ef0fbd03f55",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "289b3c69b9ce44a2",
+        "type": "ui-group",
+        "name": "Habitación 1",
+        "page": "f891abb8ae5c90ba",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "720521c9a6698f45",
+        "type": "ui-group",
+        "name": "Habitación 2",
+        "page": "f891abb8ae5c90ba",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "5b5fb963d3f82b42",
+        "type": "ui-group",
+        "name": "Habitación 3",
+        "page": "f891abb8ae5c90ba",
+        "width": 6,
+        "height": 1,
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "7d7e809c58bfb9ce",
+        "type": "ui-group",
+        "name": "Históricos",
+        "page": "f891abb8ae5c90ba",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "theme_george",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        }
+    },
+    {
+        "id": "grp_clima_george",
+        "type": "ui-group",
+        "name": "Exterior Clima Santiago de Compostela",
+        "page": "f891abb8ae5c90ba",
+        "width": "6",
+        "height": "1",
+        "order": 8,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "th_act",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        }
+    },
+    {
+        "id": "grp_act_g",
+        "type": "ui-group",
+        "name": "Control de Actuadores",
+        "page": "f891abb8ae5c90ba",
+        "width": "6",
+        "height": "1",
+        "order": 6,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "th_45",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        }
+    },
+    {
+        "id": "grp_scada_45",
+        "type": "ui-group",
+        "name": "Sinóptico SCADA - Planta 5 Ambientes",
+        "page": "f891abb8ae5c90ba",
+        "width": "12",
+        "height": "1",
+        "order": 7,
+        "showTitle": true,
+        "visible": "true",
+        "disabled": false
+    },
+    {
+        "id": "0616c9a6b962e627",
+        "type": "ui-group",
+        "name": "Nodo 1 - Pantalla",
+        "page": "f891abb8ae5c90ba",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "109f1b1e1c1e33e5",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "951798625cc6df50",
+        "type": "inject",
+        "z": "255856d0d5ad7034",
+        "name": "Cada 5 s",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "3",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "cb4b8830c86ffab9"
+            ]
+        ]
+    },
+    {
+        "id": "cb4b8830c86ffab9",
+        "type": "function",
+        "z": "255856d0d5ad7034",
+        "name": "Simulador habitaciones",
+        "func": "// Simulador de sensores virtuales — RoomSense (Grupo 3)\n// Genera un mensaje MQTT por habitación cada vez que el nodo inject dispara.\nconst PREFIJO = 'roomsenseg3';\nconst HABITACIONES = ['hab2', 'hab3'];\n\nconst r = (min, max) => Math.random() * (max - min) + min;\nconst lim = (v, min, max) => Math.min(max, Math.max(min, v));\n// Codespaces trabaja en UTC: calculamos la hora local de Galicia\nconst hora = parseInt(new Date().toLocaleString('en-GB', { timeZone: 'Europe/Madrid', hour: '2-digit', hour12: false }));\nconst deDia = hora >= 8 && hora < 20;\n\nconst estado = context.get('estado') || {};\n\nconst msgs = HABITACIONES.map(h => {\n    // Estado inicial de la habitación (solo la primera vez)\n    const s = estado[h] || { temperatura: r(18, 22), humedad: r(40, 60), co2: r(450, 700) };\n\n    // Evolución suave (random walk) para que los datos parezcan reales\n    s.presencia   = Math.random() < 0.6;                                       // PIR\n    s.temperatura = lim(s.temperatura + r(-0.2, 0.2), 15, 28);                 // SCD30\n    s.humedad     = lim(s.humedad + r(-1, 1), 30, 80);                         // SCD30\n    s.co2         = lim(s.co2 + (s.presencia ? r(5, 25) : r(-20, 0)), 400, 2000); // SCD30: sube con gente\n    s.luz         = Math.round(deDia ? r(300, 800) : r(0, 50));                // luz ambiental (lux)\n    estado[h] = s;\n\n    return {\n        topic: `${PREFIJO}/${h}/sensores`,\n        payload: {\n            habitacion: h,\n            timestamp: new Date().toISOString(),\n            temperatura: +s.temperatura.toFixed(1),   // ºC\n            humedad: +s.humedad.toFixed(1),           // %\n            co2: Math.round(s.co2),                   // ppm\n            luz: s.luz,                               // lux\n            presencia: s.presencia,                   // PIR\n            ventana_abierta: false,                   // sensor Hall\n            modo: 'AUTO'                              // pulsador\n        }\n    };\n});\n\ncontext.set('estado', estado);\nreturn [msgs];   // envía los N mensajes, uno tras otro, por la salida 1\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 100,
+        "wires": [
+            [
+                "30cc183e7b8b22d5",
+                "9f6f6e5f88813e02"
+            ]
+        ]
+    },
+    {
+        "id": "30cc183e7b8b22d5",
+        "type": "mqtt out",
+        "z": "255856d0d5ad7034",
+        "name": "Publicar sensores",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "109f1b1e1c1e33e5",
+        "x": 590,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "9f6f6e5f88813e02",
+        "type": "debug",
+        "z": "255856d0d5ad7034",
+        "name": "Enviado",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "x": 570,
+        "y": 130,
+        "wires": []
+    },
+    {
+        "id": "d30c3dd7c20b5a94",
+        "type": "mqtt in",
+        "z": "255856d0d5ad7034",
+        "name": "Recibir sensores",
+        "topic": "roomsenseg3/+/sensores",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 440,
+        "wires": [
+            [
+                "3f2bf448063b23a6",
+                "ad7957d4c45d9044",
+                "f2f88a4a91b6477e"
+            ]
+        ]
+    },
+    {
+        "id": "3f2bf448063b23a6",
+        "type": "debug",
+        "z": "255856d0d5ad7034",
+        "name": "Datos recibidos",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "ad7957d4c45d9044",
+        "type": "switch",
+        "z": "255856d0d5ad7034",
+        "name": "Por habitación",
+        "property": "payload.habitacion",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "hab1",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "hab2",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "hab3",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 440,
+        "y": 320,
+        "wires": [
+            [
+                "b6eb35cae30fe6bd"
+            ],
+            [
+                "05737afaa3b85439"
+            ],
+            [
+                "f3882a2bf87a59c2"
+            ]
+        ]
+    },
+    {
+        "id": "b6eb35cae30fe6bd",
+        "type": "function",
+        "z": "255856d0d5ad7034",
+        "name": "Extraer hab1",
+        "func": "// Guarda los últimos valores de cada nodo de la habitación (cada uno publica solo sus campos)\nconst s = Object.assign(context.get('s') || {}, msg.payload);\ncontext.set('s', s);\nconst val = v => (v === undefined ? null : { payload: v });   // null = no actualizar ese widget\nconst ventana = s.ventana ?? (s.ventana_abierta === undefined ? '--' : (s.ventana_abierta ? 'ABIERTA' : 'CERRADA'));\nreturn [\n    val(s.temperatura),\n    val(s.humedad),\n    val(s.co2),\n    val(s.luz === undefined ? undefined : `${s.luz} lx`),\n    { payload: `Presencia: ${s.presencia === undefined ? '--' : (s.presencia ? 'sí' : 'no')} · Ventana: ${ventana} · Calefacción: ${s.rele ?? s.calefaccion ?? '--'}` }\n];",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 830,
+        "y": 160,
+        "wires": [
+            [
+                "b94eafe5a894760b"
+            ],
+            [
+                "5713374b820b9037"
+            ],
+            [
+                "2fc6f45c85288d79"
+            ],
+            [
+                "06cac6b7f8202478"
+            ],
+            [
+                "35e3df0477da183c"
+            ]
+        ]
+    },
+    {
+        "id": "b94eafe5a894760b",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "Temperatura hab1",
+        "group": "289b3c69b9ce44a2",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ºC",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "10",
+                "color": "#5cd6d4",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "18",
+                "color": "#17ed07",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "25",
+                "color": "#fa0000",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "10",
+        "max": "35",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1230,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5713374b820b9037",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "Humedad hab1",
+        "group": "289b3c69b9ce44a2",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Humedad",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#ffbb00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#04ff00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "70",
+                "color": "#270aff",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1220,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2fc6f45c85288d79",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "CO2 hab1",
+        "group": "289b3c69b9ce44a2",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "CO2",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ppm",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "400",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "800",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "1200",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "400",
+        "max": "2000",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1210,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "06cac6b7f8202478",
+        "type": "ui-text",
+        "z": "255856d0d5ad7034",
+        "group": "289b3c69b9ce44a2",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "Luz hab1",
+        "label": "Luz",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1200,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "35e3df0477da183c",
+        "type": "ui-text",
+        "z": "255856d0d5ad7034",
+        "group": "289b3c69b9ce44a2",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "name": "Estado hab1",
+        "label": "Estado",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "05737afaa3b85439",
+        "type": "function",
+        "z": "255856d0d5ad7034",
+        "name": "Extraer hab2",
+        "func": "const p = msg.payload;\nreturn [\n    { payload: p.temperatura },\n    { payload: p.humedad },\n    { payload: p.co2 },\n    { payload: `${p.luz} lx` },\n    { payload: `Presencia: ${p.presencia ? 'sí' : 'no'} · Ventana: ${p.ventana_abierta ? 'abierta' : 'cerrada'} · Modo: ${p.modo}` }\n];",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 830,
+        "y": 360,
+        "wires": [
+            [
+                "44599234adf6dbfc"
+            ],
+            [
+                "457b5a9635d9c313"
+            ],
+            [
+                "6b171aee6de2f5e3"
+            ],
+            [
+                "0353b2b660b46c76"
+            ],
+            [
+                "49a061b0ccdb4c39"
+            ]
+        ]
+    },
+    {
+        "id": "44599234adf6dbfc",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "Temperatura hab2",
+        "group": "720521c9a6698f45",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ºC",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "10",
+                "color": "#5cd6d4",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "18",
+                "color": "#17ed07",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "25",
+                "color": "#fa0000",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "10",
+        "max": "35",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1230,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "457b5a9635d9c313",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "Humedad hab2",
+        "group": "720521c9a6698f45",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Humedad",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#ffbb00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#04ff00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "70",
+                "color": "#270aff",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1220,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6b171aee6de2f5e3",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "CO2 hab2",
+        "group": "720521c9a6698f45",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "CO2",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ppm",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "400",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "800",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "1200",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "400",
+        "max": "2000",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1210,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0353b2b660b46c76",
+        "type": "ui-text",
+        "z": "255856d0d5ad7034",
+        "group": "720521c9a6698f45",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "Luz hab2",
+        "label": "Luz",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1200,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "49a061b0ccdb4c39",
+        "type": "ui-text",
+        "z": "255856d0d5ad7034",
+        "group": "720521c9a6698f45",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "name": "Estado hab2",
+        "label": "Estado",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "f3882a2bf87a59c2",
+        "type": "function",
+        "z": "255856d0d5ad7034",
+        "name": "Extraer hab3",
+        "func": "const p = msg.payload;\nreturn [\n    { payload: p.temperatura },\n    { payload: p.humedad },\n    { payload: p.co2 },\n    { payload: `${p.luz} lx` },\n    { payload: `Presencia: ${p.presencia ? 'sí' : 'no'} · Ventana: ${p.ventana_abierta ? 'abierta' : 'cerrada'} · Modo: ${p.modo}` }\n];",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 830,
+        "y": 580,
+        "wires": [
+            [
+                "ab924fc59845e74c"
+            ],
+            [
+                "f423316798d83491"
+            ],
+            [
+                "82480a124f14643e"
+            ],
+            [
+                "4548cc23e27986fe"
+            ],
+            [
+                "f130a47a46f2f861"
+            ]
+        ]
+    },
+    {
+        "id": "ab924fc59845e74c",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "Temperatura hab3",
+        "group": "5b5fb963d3f82b42",
+        "order": 5,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Temperatura",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ºC",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "10",
+                "color": "#5cd6d4",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "18",
+                "color": "#17ed07",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "25",
+                "color": "#fa0000",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "10",
+        "max": "35",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1230,
+        "y": 480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f423316798d83491",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "Humedad hab3",
+        "group": "5b5fb963d3f82b42",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "Humedad",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#ffbb00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#04ff00",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "70",
+                "color": "#270aff",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1220,
+        "y": 520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "82480a124f14643e",
+        "type": "ui-gauge",
+        "z": "255856d0d5ad7034",
+        "name": "CO2 hab3",
+        "group": "5b5fb963d3f82b42",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-34",
+        "gstyle": "rounded",
+        "title": "CO2",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ppm",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "400",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "800",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "1200",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "400",
+        "max": "2000",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1210,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4548cc23e27986fe",
+        "type": "ui-text",
+        "z": "255856d0d5ad7034",
+        "group": "5b5fb963d3f82b42",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "Luz hab3",
+        "label": "Luz",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1200,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "f130a47a46f2f861",
+        "type": "ui-text",
+        "z": "255856d0d5ad7034",
+        "group": "5b5fb963d3f82b42",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "Estado hab3",
+        "label": "Estado",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1210,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "f2f88a4a91b6477e",
+        "type": "function",
+        "z": "255856d0d5ad7034",
+        "name": "Series gráficas",
+        "func": "const p = msg.payload;\nreturn [\n    { topic: p.habitacion, payload: p.temperatura },\n    { topic: p.habitacion, payload: p.co2 }\n];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 680,
+        "wires": [
+            [
+                "ebf0d462119d847b"
+            ],
+            [
+                "5ce13e27bba4435c"
+            ]
+        ]
+    },
+    {
+        "id": "ebf0d462119d847b",
+        "type": "ui-chart",
+        "z": "255856d0d5ad7034",
+        "group": "7d7e809c58bfb9ce",
+        "name": "Gráfica temperatura",
+        "label": "Temperatura (°C)",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Hora",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "{HH}:{mm}:{ss}",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "°C",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "10",
+        "ymax": "35",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 840,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5ce13e27bba4435c",
+        "type": "ui-chart",
+        "z": "255856d0d5ad7034",
+        "group": "7d7e809c58bfb9ce",
+        "name": "Gráfica CO₂",
+        "label": "CO₂ (ppm)",
+        "order": 2,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "Hora",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "{HH}:{mm}:{ss}",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "ppm",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "400",
+        "ymax": "2000",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 810,
+        "y": 720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "chg_temp_george",
+        "type": "change",
+        "z": "tab_clima_george",
+        "name": "Extraer tempc",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.tempc",
+                "tot": "msg"
+            }
+        ],
+        "x": 400,
+        "y": 120,
+        "wires": [
+            [
+                "ui_gauge_temp_george"
+            ]
+        ]
+    },
+    {
+        "id": "chg_hum_george",
+        "type": "change",
+        "z": "tab_clima_george",
+        "name": "Extraer humidity",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.humidity",
+                "tot": "msg"
+            }
+        ],
+        "x": 410,
+        "y": 180,
+        "wires": [
+            [
+                "ui_gauge_hum_george"
+            ]
+        ]
+    },
+    {
+        "id": "chg_cond_george",
+        "type": "change",
+        "z": "tab_clima_george",
+        "name": "Extraer detail",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.detail",
+                "tot": "msg"
+            }
+        ],
+        "x": 400,
+        "y": 240,
+        "wires": [
+            [
+                "ui_text_cond_george"
+            ]
+        ]
+    },
+    {
+        "id": "ui_gauge_temp_george",
+        "type": "ui-gauge",
+        "z": "tab_clima_george",
+        "name": "Temperatura Exterior",
+        "group": "grp_clima_george",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperatura Exterior",
+        "alwaysShowTitle": false,
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "-5",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "18",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "28",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "-5",
+        "max": "40",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 660,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ui_gauge_hum_george",
+        "type": "ui-gauge",
+        "z": "tab_clima_george",
+        "name": "Humedad Exterior",
+        "group": "grp_clima_george",
+        "order": 2,
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Humedad Exterior",
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c"
+            },
+            {
+                "from": "65",
+                "color": "#ffc800"
+            },
+            {
+                "from": "85",
+                "color": "#ea5353"
+            }
+        ],
+        "min": "0",
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 650,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ui_text_cond_george",
+        "type": "ui-text",
+        "z": "tab_clima_george",
+        "group": "grp_clima_george",
+        "order": 3,
+        "width": 6,
+        "height": 1,
+        "name": "Condición Actual",
+        "label": "Condición actual:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 650,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "inj_hora_george",
+        "type": "inject",
+        "z": "tab_clima_george",
+        "name": "Cada 1s",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 320,
+        "wires": [
+            [
+                "fn_hora_george"
+            ]
+        ]
+    },
+    {
+        "id": "fn_hora_george",
+        "type": "function",
+        "z": "tab_clima_george",
+        "name": "Hora España",
+        "func": "msg.payload = new Date().toLocaleTimeString('es-ES', { timeZone: 'Europe/Madrid' });\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 320,
+        "wires": [
+            [
+                "ui_text_hora_george"
+            ]
+        ]
+    },
+    {
+        "id": "ui_text_hora_george",
+        "type": "ui-text",
+        "z": "tab_clima_george",
+        "group": "grp_clima_george",
+        "order": 4,
+        "width": 6,
+        "height": 1,
+        "name": "Hora Local",
+        "label": "Hora Local:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "className": "",
+        "x": 630,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "543e8d1c6dee6712",
+        "type": "link out",
+        "z": "tab_clima_george",
+        "name": "link out 1",
+        "mode": "link",
+        "links": [
+            "aaea6b86189d527c"
+        ],
+        "x": 395,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "owm_node_george",
+        "type": "openweathermap in",
+        "z": "tab_clima_george",
+        "name": "Clima Santiago de Compostela.",
+        "wtype": "current",
+        "lon": "-8.5457",
+        "lat": "42.8805",
+        "city": "",
+        "country": "",
+        "language": "es",
+        "x": 150,
+        "y": 180,
+        "wires": [
+            [
+                "chg_temp_george",
+                "chg_hum_george",
+                "chg_cond_george",
+                "543e8d1c6dee6712"
+            ]
+        ]
+    },
+    {
+        "id": "ui_drop_h",
+        "type": "ui-dropdown",
+        "z": "tab_act_g",
+        "group": "grp_act_g",
+        "name": "Selector Habitación",
+        "label": "Habitación:",
+        "order": 1,
+        "width": 6,
+        "height": 1,
+        "passthru": true,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "Habitación 1",
+                "value": "hab1",
+                "type": "str"
+            },
+            {
+                "label": "Habitación 2",
+                "value": "hab2",
+                "type": "str"
+            },
+            {
+                "label": "Habitación 3",
+                "value": "hab3",
+                "type": "str"
+            },
+            {
+                "label": "Ambiente 4 ( Pasillo)",
+                "value": "hab4",
+                "type": "str"
+            },
+            {
+                "label": "Ambiente 5 ( Terraza / Patio )",
+                "value": "hab5",
+                "type": "str"
+            }
+        ],
+        "topic": "sel",
+        "topicType": "str",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 150,
+        "y": 80,
+        "wires": [
+            [
+                "fn_save_h"
+            ]
+        ]
+    },
+    {
+        "id": "fn_save_h",
+        "type": "function",
+        "z": "tab_act_g",
+        "name": "Guardar hab",
+        "func": "flow.set('hab_activa', msg.payload || 'hab1');\nreturn null;",
+        "outputs": 0,
+        "initialize": "flow.set('hab_activa', 'hab1');",
+        "x": 390,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "ui_sw_l",
+        "type": "ui-switch",
+        "z": "tab_act_g",
+        "name": "Luz",
+        "label": "Luz habitación",
+        "group": "grp_act_g",
+        "order": 2,
+        "width": 3,
+        "height": 1,
+        "topic": "luz",
+        "topicType": "str",
+        "layout": "row-spread",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "x": 130,
+        "y": 140,
+        "wires": [
+            [
+                "fn_route_m"
+            ]
+        ]
+    },
+    {
+        "id": "ui_sw_v",
+        "type": "ui-switch",
+        "z": "tab_act_g",
+        "name": "Ventana",
+        "label": "Ventana",
+        "group": "grp_act_g",
+        "order": 3,
+        "width": 3,
+        "height": 1,
+        "topic": "ventana",
+        "topicType": "str",
+        "layout": "row-spread",
+        "onvalue": "ABIERTA",
+        "onvalueType": "str",
+        "offvalue": "CERRADA",
+        "offvalueType": "str",
+        "x": 140,
+        "y": 190,
+        "wires": [
+            [
+                "fn_route_m"
+            ]
+        ]
+    },
+    {
+        "id": "ui_sw_c",
+        "type": "ui-switch",
+        "z": "tab_act_g",
+        "name": "Calefacción",
+        "label": "Calefacción",
+        "group": "grp_act_g",
+        "order": 4,
+        "width": 3,
+        "height": 1,
+        "topic": "calefaccion",
+        "topicType": "str",
+        "layout": "row-spread",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "x": 150,
+        "y": 240,
+        "wires": [
+            [
+                "fn_route_m"
+            ]
+        ]
+    },
+    {
+        "id": "ui_drop_m",
+        "type": "ui-dropdown",
+        "z": "tab_act_g",
+        "group": "grp_act_g",
+        "name": "Modo",
+        "label": "Modo:",
+        "order": 5,
+        "width": 3,
+        "height": 1,
+        "options": [
+            {
+                "label": "AUTO",
+                "value": "AUTO",
+                "type": "str"
+            },
+            {
+                "label": "VENTILAR",
+                "value": "VENTILAR",
+                "type": "str"
+            },
+            {
+                "label": "CALEFACCIÓN",
+                "value": "CALEFACCION",
+                "type": "str"
+            }
+        ],
+        "topic": "modo",
+        "topicType": "str",
+        "x": 130,
+        "y": 290,
+        "wires": [
+            [
+                "fn_route_m"
+            ]
+        ]
+    },
+    {
+        "id": "fn_route_m",
+        "type": "function",
+        "z": "tab_act_g",
+        "name": "Enrutar MQTT",
+        "func": "const h = flow.get('hab_activa') || 'hab1';\nlet act = msg.topic;\nlet val = msg.payload;\n\nif (act === 'auxiliar') {\n    if (h === 'hab5') {\n        act = 'toldo';\n        val = (val === 'ON') ? 'ABIERTO' : 'CERRADO';\n    } else {\n        act = 'extractor';\n    }\n}\n\nmsg.topic = `roomsenseg3/${h}/actuadores`;\nmsg.payload = { habitacion: h, actuador: act, valor: val };\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 210,
+        "wires": [
+            [
+                "mqtt_out_a"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_a",
+        "type": "mqtt out",
+        "z": "tab_act_g",
+        "name": "Publicar Orden",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "109f1b1e1c1e33e5",
+        "x": 630,
+        "y": 210,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_a",
+        "type": "mqtt in",
+        "z": "tab_act_g",
+        "name": "Confirmación Nodo",
+        "topic": "roomsenseg3/+/actuadores",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 170,
+        "y": 480,
+        "wires": [
+            [
+                "fn_fmt_a"
+            ]
+        ]
+    },
+    {
+        "id": "fn_fmt_a",
+        "type": "function",
+        "z": "tab_act_g",
+        "name": "Formatear",
+        "func": "msg.payload = `${msg.payload.habitacion.toUpperCase()} (${msg.payload.actuador}) -> ${msg.payload.valor}`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 480,
+        "wires": [
+            [
+                "ui_txt_a"
+            ]
+        ]
+    },
+    {
+        "id": "ui_txt_a",
+        "type": "ui-text",
+        "z": "tab_act_g",
+        "group": "grp_act_g",
+        "order": 7,
+        "width": 6,
+        "height": 1,
+        "name": "Última Orden",
+        "label": "Última orden MQTT:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 630,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "c749bc75846385cd",
+        "type": "ui-switch",
+        "z": "tab_act_g",
+        "name": "",
+        "label": "Extractor / Toldo",
+        "group": "grp_act_g",
+        "order": 6,
+        "width": "6",
+        "height": "1",
+        "passthru": false,
+        "decouple": false,
+        "topic": "auxiliar",
+        "topicType": "str",
+        "style": "",
+        "className": "",
+        "layout": "row-spread",
+        "clickableArea": "switch",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "x": 140,
+        "y": 360,
+        "wires": [
+            [
+                "fn_route_m"
+            ]
+        ]
+    },
+    {
+        "id": "inj_sim45",
+        "type": "inject",
+        "z": "tab_amb45_g",
+        "name": "Simular Amb 4 y 5 (5s)",
+        "repeat": "5",
+        "once": true,
+        "onceDelay": 1,
+        "x": 160,
+        "y": 80,
+        "wires": [
+            [
+                "fn_sim_amb4",
+                "fn_sim_amb5"
+            ]
+        ]
+    },
+    {
+        "id": "fn_sim_amb4",
+        "type": "function",
+        "z": "tab_amb45_g",
+        "name": "Simulador Pasillo (hab4)",
+        "func": "const pres = Math.random() > 0.6 ? 1 : 0;\nconst lux = pres ? Math.floor(250 + Math.random()*150) : Math.floor(20 + Math.random()*60);\nmsg.topic = 'roomsenseg3/hab4/sensores';\nmsg.payload = { presencia: pres, luz: lux };\nreturn msg;",
+        "outputs": 1,
+        "x": 410,
+        "y": 60,
+        "wires": [
+            [
+                "mqtt_out_45"
+            ]
+        ]
+    },
+    {
+        "id": "fn_sim_amb5",
+        "type": "function",
+        "z": "tab_amb45_g",
+        "name": "Simulador Terraza (hab5)",
+        "func": "const uv = Number((Math.random()*5).toFixed(1));\nconst lluvia = Math.random() > 0.7 ? 'Lluvia' : 'Seco';\nmsg.topic = 'roomsenseg3/hab5/sensores';\nmsg.payload = { uv: uv, lluvia: lluvia };\nreturn msg;",
+        "outputs": 1,
+        "x": 410,
+        "y": 110,
+        "wires": [
+            [
+                "mqtt_out_45"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_45",
+        "type": "mqtt out",
+        "z": "tab_amb45_g",
+        "name": "Publicar Amb 4 y 5",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "109f1b1e1c1e33e5",
+        "x": 750,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_45",
+        "type": "mqtt in",
+        "z": "tab_amb45_g",
+        "name": "Escuchar Todos Ambientes",
+        "topic": "roomsenseg3/+/+",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 160,
+        "y": 200,
+        "wires": [
+            [
+                "fn_dist_45"
+            ]
+        ]
+    },
+    {
+        "id": "fn_dist_45",
+        "type": "function",
+        "z": "tab_amb45_g",
+        "name": "Enrutar a UI y SCADA",
+        "func": "const p = msg.topic.split('/');\nconst h = p[1];\nconst tipo = p[2];\nmsg.scada_hab = h;\nmsg.scada_tipo = tipo;\nlet m4 = null, m5 = null;\nif (h === 'hab4' && tipo === 'sensores') m4 = { payload: `Presencia: ${msg.payload.presencia ? 'SÍ' : 'NO'} · Luz: ${msg.payload.luz} lx` };\nif (h === 'hab5' && tipo === 'sensores') m5 = { payload: `Estado: ${msg.payload.lluvia} · Índice UV: ${msg.payload.uv}` };\nreturn [msg, m4, m5];",
+        "outputs": 3,
+        "x": 410,
+        "y": 200,
+        "wires": [
+            [
+                "ui_scada_45"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "ui_scada_45",
+        "type": "ui-template",
+        "z": "tab_amb45_g",
+        "group": "grp_scada_45",
+        "page": "",
+        "ui": "",
+        "name": "Sinóptico Planta 5 Ambientes",
+        "order": 1,
+        "width": 12,
+        "height": "12",
+        "format": "<template>\n  <div style=\"background:#0f172a; padding:12px; border-radius:10px; color:#f8fafc; font-family:sans-serif; overflow:hidden;\">\n    <div style=\"display:flex; justify-content:space-between; margin-bottom:8px;\">\n      <strong style=\"color:#38bdf8;\">🏢 SINÓPTICO SCADA - 5 AMBIENTES INTEGRADOS</strong>\n      <span style=\"font-size:12px; color:#94a3b8;\">Clic sobre actuadores en el plano para operar</span>\n    </div>\n    <svg viewBox=\"0 0 820 430\" preserveAspectRatio=\"xMidYMid meet\" style=\"width:100%; height:auto; max-height:510px; display:block; background:#1e293b; border-radius:8px; border:2px solid #334155;\">\n      <g v-for=\"(h, idx) in ['hab1', 'hab2', 'hab3']\" :key=\"h\" :transform=\"`translate(${20 + idx * 265}, 20)`\">\n        <rect x=\"0\" y=\"0\" width=\"250\" height=\"160\" rx=\"4\" :fill=\"amb[h].luz === 'ON' ? '#fef08a' : '#0f172a'\" :fill-opacity=\"amb[h].luz === 'ON' ? '0.18' : '0.85'\" stroke=\"#64748b\" stroke-width=\"3\"/>\n        <text x=\"12\" y=\"24\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"bold\">Ambiente {{ idx + 1 }}</text>\n        <text x=\"12\" y=\"46\" fill=\"#38bdf8\" font-size=\"13\">🌡️ {{ amb[h].temp }} °C  |  💧 {{ amb[h].hum }}%</text>\n        <text x=\"12\" y=\"66\" fill=\"#a7f3d0\" font-size=\"12\">☁️ CO₂: {{ amb[h].co2 }} ppm</text>\n        <g @click=\"toggle(h, 'ventana', amb[h].ventana === 'ABIERTA' ? 'CERRADA' : 'ABIERTA')\" style=\"cursor:pointer;\">\n          <rect x=\"85\" y=\"-4\" width=\"80\" height=\"8\" fill=\"#0284c7\"/>\n          <line x1=\"85\" y1=\"0\" :x2=\"amb[h].ventana === 'ABIERTA' ? 115 : 125\" :y2=\"amb[h].ventana === 'ABIERTA' ? -18 : 0\" stroke=\"#38bdf8\" stroke-width=\"4\"/>\n          <line x1=\"165\" y1=\"0\" :x2=\"amb[h].ventana === 'ABIERTA' ? 135 : 125\" :y2=\"amb[h].ventana === 'ABIERTA' ? -18 : 0\" stroke=\"#38bdf8\" stroke-width=\"4\"/>\n          <text x=\"190\" y=\"24\" text-anchor=\"middle\" fill=\"#7dd3fc\" font-size=\"10\">Ventana: {{ amb[h].ventana }}</text>\n        </g>\n        <g @click=\"toggle(h, 'luz', amb[h].luz === 'ON' ? 'OFF' : 'ON')\" transform=\"translate(55, 112)\" style=\"cursor:pointer;\">\n          <circle cx=\"0\" cy=\"0\" r=\"15\" :fill=\"amb[h].luz === 'ON' ? '#facc15' : '#475569'\"/>\n          <text x=\"0\" y=\"27\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11\">💡 {{ amb[h].luz }}</text>\n        </g>\n        <g @click=\"toggle(h, 'calefaccion', amb[h].calefaccion === 'ON' ? 'OFF' : 'ON')\" transform=\"translate(165, 100)\" style=\"cursor:pointer;\">\n          <rect x=\"0\" y=\"0\" width=\"46\" height=\"20\" rx=\"3\" :fill=\"amb[h].calefaccion === 'ON' ? '#ef4444' : '#475569'\"/>\n          <text x=\"23\" y=\"39\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11\">🔥 {{ amb[h].calefaccion }}</text>\n        </g>\n      </g>\n      <g transform=\"translate(20, 192)\">\n        <rect x=\"0\" y=\"0\" width=\"780\" height=\"85\" rx=\"4\" :fill=\"amb.hab4.luz === 'ON' ? '#fef08a' : '#0f172a'\" :fill-opacity=\"amb.hab4.luz === 'ON' ? '0.18' : '0.85'\" stroke=\"#64748b\" stroke-width=\"3\"/>\n        <text x=\"15\" y=\"26\" fill=\"#f8fafc\" font-size=\"14\" font-weight=\"bold\">Ambiente 4 · Pasillo Distribuidor</text>\n        <text x=\"15\" y=\"52\" fill=\"#cbd5e1\" font-size=\"13\">🚶 Presencia: {{ amb.hab4.presencia ? 'DETECTADA' : 'Libre' }}  |  ☀️ Luz int.: {{ amb.hab4.luz_lux }} lx</text>\n        <g @click=\"toggle('hab4', 'luz', amb.hab4.luz === 'ON' ? 'OFF' : 'ON')\" transform=\"translate(610, 35)\" style=\"cursor:pointer;\">\n          <circle cx=\"0\" cy=\"0\" r=\"14\" :fill=\"amb.hab4.luz === 'ON' ? '#facc15' : '#475569'\"/>\n          <text x=\"0\" y=\"27\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11\">💡 {{ amb.hab4.luz }}</text>\n        </g>\n        <g @click=\"toggle('hab4', 'extractor', amb.hab4.extractor === 'ON' ? 'OFF' : 'ON')\" transform=\"translate(715, 35)\" style=\"cursor:pointer;\">\n          <circle cx=\"0\" cy=\"0\" r=\"14\" :fill=\"amb.hab4.extractor === 'ON' ? '#38bdf8' : '#475569'\"/>\n          <text x=\"0\" y=\"27\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11\">🌀 {{ amb.hab4.extractor }}</text>\n        </g>\n      </g>\n      <g transform=\"translate(20, 290)\">\n        <rect x=\"0\" y=\"0\" width=\"780\" height=\"120\" rx=\"6\" fill=\"#0c4a6e\" fill-opacity=\"0.45\" stroke=\"#0284c7\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/>\n        <text x=\"15\" y=\"26\" fill=\"#38bdf8\" font-size=\"14\" font-weight=\"bold\">Ambiente 5 · Terraza / Patio Exterior - Santiago de Compostela (Sensores + OpenWeatherMap)</text>\n        <text x=\"15\" y=\"54\" fill=\"#f8fafc\" font-size=\"13\">🌤️ Ext.: {{ ext.temp }} °C · {{ ext.hum }}% ({{ ext.detail }})</text>\n        <text x=\"15\" y=\"82\" fill=\"#bae6fd\" font-size=\"13\">🌧️ Sensor Terraza: {{ amb.hab5.lluvia }}  |  🔆 Índice UV: {{ amb.hab5.uv }}</text>\n        <g @click=\"toggle('hab5', 'luz', amb.hab5.luz === 'ON' ? 'OFF' : 'ON')\" transform=\"translate(610, 50)\" style=\"cursor:pointer;\">\n          <circle cx=\"0\" cy=\"0\" r=\"14\" :fill=\"amb.hab5.luz === 'ON' ? '#facc15' : '#475569'\"/>\n          <text x=\"0\" y=\"27\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11\">💡 {{ amb.hab5.luz }}</text>\n        </g>\n        <g @click=\"toggle('hab5', 'toldo', amb.hab5.toldo === 'ABIERTO' ? 'CERRADO' : 'ABIERTO')\" transform=\"translate(690, 38)\" style=\"cursor:pointer;\">\n          <rect x=\"0\" y=\"0\" width=\"64\" height=\"22\" rx=\"4\" :fill=\"amb.hab5.toldo === 'ABIERTO' ? '#10b981' : '#64748b'\"/>\n          <text x=\"32\" y=\"39\" text-anchor=\"middle\" fill=\"#e2e8f0\" font-size=\"11\">⛱️ {{ amb.hab5.toldo }}</text>\n        </g>\n      </g>\n    </svg>\n  </div>\n</template>\n<script>\nexport default {\n  data() {\n    return {\n      amb: {\n        hab1: { temp: '--', hum: '--', co2: '--', luz: 'OFF', ventana: 'CERRADA', calefaccion: 'OFF' },\n        hab2: { temp: '--', hum: '--', co2: '--', luz: 'OFF', ventana: 'CERRADA', calefaccion: 'OFF' },\n        hab3: { temp: '--', hum: '--', co2: '--', luz: 'OFF', ventana: 'CERRADA', calefaccion: 'OFF' },\n        hab4: { presencia: 0, luz_lux: 0, luz: 'OFF', extractor: 'OFF' },\n        hab5: { lluvia: 'Seco', uv: 0, luz: 'OFF', toldo: 'CERRADO' }\n      },\n      ext: { temp: '--', hum: '--', detail: 'Conectando...' }\n    }\n  },\n  methods: {\n    toggle(hab, act, val) {\n      this.amb[hab][act] = val;\n      this.send({ topic: `roomsenseg3/${hab}/actuadores`, payload: { habitacion: hab, actuador: act, valor: val } });\n    }\n  },\n  watch: {\n    msg() {\n      if (!this.msg || !this.msg.payload) return;\n      if (this.msg.payload.tempc !== undefined) {\n        this.ext = { temp: this.msg.payload.tempc, hum: this.msg.payload.humidity, detail: this.msg.payload.detail };\n        return;\n      }\n      const h = this.msg.scada_hab;\n      if (h && this.amb[h]) {\n        if (this.msg.scada_tipo === 'sensores') {\n          const p = this.msg.payload;\n          if (p.temp !== undefined) this.amb[h].temp = p.temp;\n          if (p.temperatura !== undefined) this.amb[h].temp = p.temperatura;\n          if (p.humedad !== undefined) this.amb[h].hum = p.humedad;\n          if (p.co2 !== undefined) this.amb[h].co2 = p.co2;\n          if (p.presencia !== undefined) this.amb[h].presencia = p.presencia;\n          if (p.luz !== undefined) this.amb[h].luz_lux = p.luz;\n          if (p.lluvia !== undefined) this.amb[h].lluvia = p.lluvia;\n          if (p.uv !== undefined) this.amb[h].uv = p.uv;\n        } else if (this.msg.scada_tipo === 'actuadores') {\n          const { actuador, valor } = this.msg.payload;\n          if (actuador && valor !== undefined) this.amb[h][actuador] = valor;\n        }\n      }\n    }\n  }\n}\n</script>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 860,
+        "y": 140,
+        "wires": [
+            [
+                "mqtt_out_45"
+            ]
+        ]
+    },
+    {
+        "id": "aaea6b86189d527c",
+        "type": "link in",
+        "z": "tab_amb45_g",
+        "name": "link in 1",
+        "links": [
+            "543e8d1c6dee6712"
+        ],
+        "x": 415,
+        "y": 320,
+        "wires": [
+            [
+                "2f9072c3fcecc002"
+            ]
+        ]
+    },
+    {
+        "id": "2f9072c3fcecc002",
+        "type": "function",
+        "z": "tab_amb45_g",
+        "name": "Guardar Clima",
+        "func": "if (msg.payload && msg.payload.tempc !== undefined) {\n    flow.set('ultimo_clima', msg.payload);\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 320,
+        "wires": [
+            [
+                "ui_scada_45"
+            ]
+        ]
+    },
+    {
+        "id": "9060bf59bbd1e03f",
+        "type": "function",
+        "z": "tab_amb45_g",
+        "name": "Recuperar Clima",
+        "func": "const c = flow.get('ultimo_clima');\nif (c) {\n    return { payload: c };\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 420,
+        "wires": [
+            [
+                "ui_scada_45"
+            ]
+        ]
+    },
+    {
+        "id": "2118c364af2898be",
+        "type": "ui-event",
+        "z": "tab_amb45_g",
+        "ui": "3769eeca07a3b7d9",
+        "name": "",
+        "x": 390,
+        "y": 420,
+        "wires": [
+            [
+                "9060bf59bbd1e03f"
+            ]
+        ]
+    },
+    {
+        "id": "197a6ca0e5192396",
+        "type": "mqtt in",
+        "z": "312f6bdec3a1a50e",
+        "name": "Presencia hab1",
+        "topic": "roomsenseg3/hab1/sensores",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 340,
+        "wires": [
+            [
+                "6c80f0447fc5e034",
+                "587b42cb7c87d283"
+            ]
+        ]
+    },
+    {
+        "id": "7cd0dbee96ee9eb0",
+        "type": "mqtt in",
+        "z": "312f6bdec3a1a50e",
+        "name": "Órdenes hab1",
+        "topic": "roomsenseg3/hab1/actuadores",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 420,
+        "wires": [
+            [
+                "6c80f0447fc5e034"
+            ]
+        ]
+    },
+    {
+        "id": "35977f5d906fc9b2",
+        "type": "inject",
+        "z": "312f6bdec3a1a50e",
+        "name": "Comprobar cada 30 s",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 200,
+        "y": 240,
+        "wires": [
+            [
+                "6c80f0447fc5e034"
+            ]
+        ]
+    },
+    {
+        "id": "6c80f0447fc5e034",
+        "type": "function",
+        "z": "312f6bdec3a1a50e",
+        "name": "Luz automática hab1",
+        "func": "\n// Control automático de la luz de hab1 según la presencia\n// - Enciende cuando la habitación pasa de vacía a ocupada.\n// - Apaga cuando pasan 10 minutos sin detectar a nadie.\nconst HAB = 'hab1';\nconst TIEMPO_SIN_PRESENCIA = 10 * 60 * 1000;   // 10 minutos en ms (para probar: 30 * 1000)\n\nlet estado = context.get('estado');\nif (!estado) {\n    estado = {\n        presenciaAnterior: false,\n        ultimaPresencia: Date.now(),\n        luzEncendida: false\n    };\n}\nconst ahora = Date.now();\nlet orden = null;\n\n// 1. Mensaje del sensor de presencia\nif (msg.topic === `roomsenseg3/${HAB}/sensores`) {\n    // Por este topic también publican otros nodos de la habitación (ventana...)\n    if (msg.payload.presencia === undefined) {\n        return null;\n    }\n    const presencia = (msg.payload.presencia === true);\n\n    if (presencia) {\n        estado.ultimaPresencia = ahora;\n        if (!estado.presenciaAnterior) {\n            orden = 'ON';   // de nadie a alguien\n        }\n    }\n    estado.presenciaAnterior = presencia;\n}\n\n// 2. Orden de luz (del dashboard o de esta misma función)\nif (msg.topic === `roomsenseg3/${HAB}/actuadores`) {\n    if (msg.payload.actuador === 'luz') {\n        estado.luzEncendida = (msg.payload.valor === 'ON');\n        if (estado.luzEncendida) {\n            // Si alguien la enciende a mano, los 10 minutos cuentan desde ahí\n            estado.ultimaPresencia = ahora;\n        }\n    }\n    context.set('estado', estado);\n    return null;\n}\n\n// 3. Comprobar si hay que apagar (con cada mensaje y con el tick)\nif (orden === null && estado.luzEncendida) {\n    if (ahora - estado.ultimaPresencia >= TIEMPO_SIN_PRESENCIA) {\n        orden = 'OFF';  // 10 minutos sin nadie\n    }\n}\n\n// 4. Guardar estado y enviar la orden si la hay\nif (orden === 'ON') {\n    estado.luzEncendida = true;\n}\nif (orden === 'OFF') {\n    estado.luzEncendida = false;\n}\ncontext.set('estado', estado);\n\nlet texto = 'Luz ';\nif (estado.luzEncendida) {\n    texto += 'ON';\n} else {\n    texto += 'OFF';\n}\nif (estado.presenciaAnterior) {\n    texto += ' · con presencia';\n} else {\n    texto += ' · sin presencia';\n}\nnode.status({ fill: 'blue', shape: 'dot', text: texto });\n\nif (orden === null) {\n    return null;\n}\nreturn {\n    topic: `roomsenseg3/${HAB}/actuadores`,\n    payload: { habitacion: HAB, actuador: 'luz', valor: orden }\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 360,
+        "wires": [
+            [
+                "182fada770daa222"
+            ]
+        ]
+    },
+    {
+        "id": "182fada770daa222",
+        "type": "mqtt out",
+        "z": "312f6bdec3a1a50e",
+        "name": "Enviar orden luz",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "109f1b1e1c1e33e5",
+        "x": 800,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "587b42cb7c87d283",
+        "type": "debug",
+        "z": "312f6bdec3a1a50e",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "6b39961cc8ee84bc",
+        "type": "function",
+        "z": "f26b5968e286f7c8",
+        "name": "Paginas pantalla (datos hab2)",
+        "func": "// Pantalla de hab1: rota cada 5 s entre páginas con los datos de la habitación 2 (nodo 3 real de CO2, temperatura, humedad y luz)\nconst s = Object.assign(context.get('s') || {}, msg.payload);   // últimos valores recibidos\ncontext.set('s', s);\nconst paginas = [\n    ['Temp', `${s.temperatura ?? '--'} C`],\n    ['Humedad', `${s.humedad ?? '--'} %`],\n    ['CO2 ppm', `${s.co2 ?? '--'}`],\n    ['Luz', `${s.luz ?? '--'} lx`]\n];\nconst i = (context.get('i') || 0) % paginas.length;\ncontext.set('i', i + 1);\nreturn { topic: 'roomsenseg3/hab1/actuadores/pantalla', payload: paginas[i].join('\\n') };",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 440,
+        "wires": [
+            [
+                "598ab6a7564dd3cb"
+            ]
+        ]
+    },
+    {
+        "id": "9d3dbc831d589811",
+        "type": "mqtt in",
+        "z": "f26b5968e286f7c8",
+        "name": "Estado pantalla",
+        "topic": "roomsenseg3/nodos/pantalla/estado",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 220,
+        "y": 140,
+        "wires": [
+            [
+                "5e18884bd747621b"
+            ]
+        ]
+    },
+    {
+        "id": "5e18884bd747621b",
+        "type": "debug",
+        "z": "f26b5968e286f7c8",
+        "name": "Debug estado pantalla",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "237560066e4a6ea6",
+        "type": "ui-text-input",
+        "z": "f26b5968e286f7c8",
+        "group": "0616c9a6b962e627",
+        "name": "Entrada mensaje pantalla",
+        "label": "Mensaje (máx. 8 + 8, separa líneas con | )",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": false,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 210,
+        "y": 360,
+        "wires": [
+            [
+                "55e93658b9c5371f"
+            ]
+        ]
+    },
+    {
+        "id": "55e93658b9c5371f",
+        "type": "function",
+        "z": "f26b5968e286f7c8",
+        "name": "Formatear mensaje",
+        "func": "if (typeof msg.payload !== 'string') return null;\nreturn { topic: 'roomsenseg3/hab1/actuadores/pantalla', payload: msg.payload.replace('|', '\\n') };",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 360,
+        "wires": [
+            [
+                "598ab6a7564dd3cb"
+            ]
+        ]
+    },
+    {
+        "id": "598ab6a7564dd3cb",
+        "type": "mqtt out",
+        "z": "f26b5968e286f7c8",
+        "name": "Enviar a pantalla",
+        "topic": "",
+        "qos": "0",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "109f1b1e1c1e33e5",
+        "x": 730,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "a1b2c3d4e5f60708",
+        "type": "mqtt in",
+        "z": "f26b5968e286f7c8",
+        "name": "Sensores hab2",
+        "topic": "roomsenseg3/hab2/sensores",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 440,
+        "wires": [
+            [
+                "6b39961cc8ee84bc"
+            ]
+        ]
+    },
+    {
+        "id": "1a4bfa0cb1d6b039",
+        "type": "rpi-sensehatsim in",
+        "z": "ce535ab96766ba9b",
+        "name": "",
+        "motion": false,
+        "env": true,
+        "stick": true,
+        "x": 80,
+        "y": 160,
+        "wires": [
+            [
+                "93df18e3ba515399"
+            ]
+        ]
+    },
+    {
+        "id": "93df18e3ba515399",
+        "type": "debug",
+        "z": "ce535ab96766ba9b",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 260,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "721f6ae200e492a4",
+        "type": "mqtt in",
+        "z": "ce535ab96766ba9b",
+        "name": "Mosquitto Cloudlet",
+        "topic": "NAPIoT/P3",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "109f1b1e1c1e33e5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 110,
+        "y": 260,
+        "wires": [
+            [
+                "a1b01f8a3ce62839"
+            ]
+        ]
+    },
+    {
+        "id": "a1b01f8a3ce62839",
+        "type": "debug",
+        "z": "ce535ab96766ba9b",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 320,
+        "y": 260,
+        "wires": []
+    }
+]
