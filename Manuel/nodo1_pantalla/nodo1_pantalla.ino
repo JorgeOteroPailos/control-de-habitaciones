@@ -10,10 +10,12 @@
 // ======================= CONFIGURACIÓN =======================
 #define USAR_LCD_REAL 0                 // 0 = simulada (monitor serie), 1 = LCD real
 
-const char* WIFI_SSID = "XXXX";
-const char* WIFI_PASS = "XXXX";
+const char* WIFI_SSID = "iPhone de Manuel Amigo";
+const char* WIFI_PASS = "manu2003";
 
-const char* MQTT_HOST = "test.mosquitto.org";
+//const char* MQTT_HOST = "test.mosquitto.org";
+const char* MQTT_HOST = "172.20.10.3";
+//const uint16_t MQTT_PORT = 1883;
 const uint16_t MQTT_PORT = 1883;
 const char* NODO_ID = "roomsenseg3-nodo1-pantalla";   // ID de cliente MQTT: debe ser único
 
